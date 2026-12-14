@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:54:24.007Z",
+  "generated_at": "2026-12-14T10:24:15.805Z",
   "system_config": {
     "active_season": "2026-2027"
   },
@@ -1475,9 +1475,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-06",
-      "checked_at": "2026-12-13T09:51:44.681Z",
+      "checked_at": "2026-12-14T10:21:58.270Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:44.681Z"
+      "source_checked_at": "2026-12-14T10:21:58.270Z"
     },
     "surfsnow_000000003049": {
       "product_id": "000000003049",
@@ -1490,9 +1490,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:51:46.084Z",
+      "checked_at": "2026-12-14T10:21:59.596Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:46.084Z"
+      "source_checked_at": "2026-12-14T10:21:59.596Z"
     },
     "surfsnow_000000003050": {
       "product_id": "000000003050",
@@ -1505,9 +1505,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:51:47.122Z",
+      "checked_at": "2026-12-14T10:22:00.583Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:47.122Z"
+      "source_checked_at": "2026-12-14T10:22:00.583Z"
     },
     "surfsnow_000000003053": {
       "product_id": "000000003053",
@@ -1520,9 +1520,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-10",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:51:48.677Z",
+      "checked_at": "2026-12-14T10:22:01.799Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:48.677Z"
+      "source_checked_at": "2026-12-14T10:22:01.799Z"
     },
     "surfsnow_000000003055": {
       "product_id": "000000003055",
@@ -1535,9 +1535,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:51:50.006Z",
+      "checked_at": "2026-12-14T10:22:03.012Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:50.006Z"
+      "source_checked_at": "2026-12-14T10:22:03.012Z"
     },
     "surfsnow_000000003057": {
       "product_id": "000000003057",
@@ -1550,9 +1550,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:51:51.534Z",
+      "checked_at": "2026-12-14T10:22:04.218Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:51.534Z"
+      "source_checked_at": "2026-12-14T10:22:04.218Z"
     },
     "surfsnow_000000003058": {
       "product_id": "000000003058",
@@ -1565,9 +1565,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:51:53.022Z",
+      "checked_at": "2026-12-14T10:22:05.231Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:53.022Z"
+      "source_checked_at": "2026-12-14T10:22:05.231Z"
     },
     "surfsnow_000000003059": {
       "product_id": "000000003059",
@@ -1580,9 +1580,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-12",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:51:54.066Z",
+      "checked_at": "2026-12-14T10:22:06.308Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:54.066Z"
+      "source_checked_at": "2026-12-14T10:22:06.308Z"
     },
     "surfsnow_000000003061": {
       "product_id": "000000003061",
@@ -1595,9 +1595,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-12",
       "sale_end": "2027-02-28",
-      "checked_at": "2026-12-13T09:51:55.385Z",
+      "checked_at": "2026-12-14T10:22:07.620Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:55.385Z"
+      "source_checked_at": "2026-12-14T10:22:07.620Z"
     },
     "surfsnow_000000003062": {
       "product_id": "000000003062",
@@ -1610,9 +1610,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-12",
       "sale_end": "2027-02-28",
-      "checked_at": "2026-12-13T09:51:56.721Z",
+      "checked_at": "2026-12-14T10:22:08.918Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:56.721Z"
+      "source_checked_at": "2026-12-14T10:22:08.918Z"
     },
     "surfsnow_000000003064": {
       "product_id": "000000003064",
@@ -1625,9 +1625,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:51:58.218Z",
+      "checked_at": "2026-12-14T10:22:10.149Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:58.218Z"
+      "source_checked_at": "2026-12-14T10:22:10.149Z"
     },
     "surfsnow_000000003066": {
       "product_id": "000000003066",
@@ -1640,9 +1640,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:51:59.550Z",
+      "checked_at": "2026-12-14T10:22:11.143Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:51:59.550Z"
+      "source_checked_at": "2026-12-14T10:22:11.143Z"
     },
     "surfsnow_000000003067": {
       "product_id": "000000003067",
@@ -1655,9 +1655,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:00.892Z",
+      "checked_at": "2026-12-14T10:22:12.336Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:00.892Z"
+      "source_checked_at": "2026-12-14T10:22:12.336Z"
     },
     "surfsnow_000000003082": {
       "product_id": "000000003082",
@@ -1670,9 +1670,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:02.330Z",
+      "checked_at": "2026-12-14T10:22:13.549Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:02.330Z"
+      "source_checked_at": "2026-12-14T10:22:13.549Z"
     },
     "surfsnow_000000003083": {
       "product_id": "000000003083",
@@ -1685,9 +1685,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:03.759Z",
+      "checked_at": "2026-12-14T10:22:14.751Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:03.759Z"
+      "source_checked_at": "2026-12-14T10:22:14.751Z"
     },
     "surfsnow_000000003084": {
       "product_id": "000000003084",
@@ -1700,9 +1700,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-10",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:52:05.309Z",
+      "checked_at": "2026-12-14T10:22:15.741Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:05.309Z"
+      "source_checked_at": "2026-12-14T10:22:15.741Z"
     },
     "surfsnow_000000003086": {
       "product_id": "000000003086",
@@ -1715,9 +1715,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:06.626Z",
+      "checked_at": "2026-12-14T10:22:16.961Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:06.626Z"
+      "source_checked_at": "2026-12-14T10:22:16.961Z"
     },
     "surfsnow_000000003087": {
       "product_id": "000000003087",
@@ -1730,9 +1730,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-12",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:52:08.100Z",
+      "checked_at": "2026-12-14T10:22:18.038Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:08.100Z"
+      "source_checked_at": "2026-12-14T10:22:18.038Z"
     },
     "surfsnow_000000003091": {
       "product_id": "000000003091",
@@ -1745,9 +1745,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:09.225Z",
+      "checked_at": "2026-12-14T10:22:19.099Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:09.225Z"
+      "source_checked_at": "2026-12-14T10:22:19.099Z"
     },
     "surfsnow_000000003093": {
       "product_id": "000000003093",
@@ -1760,9 +1760,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:10.547Z",
+      "checked_at": "2026-12-14T10:22:20.311Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:10.547Z"
+      "source_checked_at": "2026-12-14T10:22:20.311Z"
     },
     "surfsnow_000000003094": {
       "product_id": "000000003094",
@@ -1775,9 +1775,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:11.880Z",
+      "checked_at": "2026-12-14T10:22:21.309Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:11.880Z"
+      "source_checked_at": "2026-12-14T10:22:21.309Z"
     },
     "surfsnow_000000003106": {
       "product_id": "000000003106",
@@ -1790,9 +1790,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2027-03-28",
-      "checked_at": "2026-12-13T09:52:12.903Z",
+      "checked_at": "2026-12-14T10:22:22.511Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:12.903Z"
+      "source_checked_at": "2026-12-14T10:22:22.511Z"
     },
     "surfsnow_000000003110": {
       "product_id": "000000003110",
@@ -1805,9 +1805,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:52:13.939Z",
+      "checked_at": "2026-12-14T10:22:23.495Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:13.939Z"
+      "source_checked_at": "2026-12-14T10:22:23.495Z"
     },
     "surfsnow_000000003112": {
       "product_id": "000000003112",
@@ -1820,9 +1820,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:52:15.361Z",
+      "checked_at": "2026-12-14T10:22:24.494Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:15.361Z"
+      "source_checked_at": "2026-12-14T10:22:24.494Z"
     },
     "surfsnow_000000003114": {
       "product_id": "000000003114",
@@ -1835,9 +1835,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-05",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:16.767Z",
+      "checked_at": "2026-12-14T10:22:25.490Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:16.767Z"
+      "source_checked_at": "2026-12-14T10:22:25.490Z"
     },
     "surfsnow_000000003121": {
       "product_id": "000000003121",
@@ -1850,9 +1850,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:52:17.805Z",
+      "checked_at": "2026-12-14T10:22:26.469Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:17.805Z"
+      "source_checked_at": "2026-12-14T10:22:26.469Z"
     },
     "surfsnow_000000003123": {
       "product_id": "000000003123",
@@ -1865,9 +1865,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-05",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:19.147Z",
+      "checked_at": "2026-12-14T10:22:27.576Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:19.147Z"
+      "source_checked_at": "2026-12-14T10:22:27.576Z"
     },
     "surfsnow_000000003137": {
       "product_id": "000000003137",
@@ -1880,9 +1880,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2027-02-28",
-      "checked_at": "2026-12-13T09:52:20.455Z",
+      "checked_at": "2026-12-14T10:22:28.864Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:20.455Z"
+      "source_checked_at": "2026-12-14T10:22:28.864Z"
     },
     "surfsnow_000000003138": {
       "product_id": "000000003138",
@@ -1895,9 +1895,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2027-02-28",
-      "checked_at": "2026-12-13T09:52:21.786Z",
+      "checked_at": "2026-12-14T10:22:29.939Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:21.786Z"
+      "source_checked_at": "2026-12-14T10:22:29.939Z"
     },
     "surfsnow_000000003147": {
       "product_id": "000000003147",
@@ -1910,9 +1910,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-09-12",
       "sale_end": "2027-02-28",
-      "checked_at": "2026-12-13T09:52:23.337Z",
+      "checked_at": "2026-12-14T10:22:30.969Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:23.337Z"
+      "source_checked_at": "2026-12-14T10:22:30.969Z"
     },
     "surfsnow_000000003158": {
       "product_id": "000000003158",
@@ -1925,9 +1925,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:24.380Z",
+      "checked_at": "2026-12-14T10:22:32.183Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:24.380Z"
+      "source_checked_at": "2026-12-14T10:22:32.183Z"
     },
     "surfsnow_000000003159": {
       "product_id": "000000003159",
@@ -1940,9 +1940,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:25.791Z",
+      "checked_at": "2026-12-14T10:22:33.174Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:25.791Z"
+      "source_checked_at": "2026-12-14T10:22:33.174Z"
     },
     "surfsnow_000000003160": {
       "product_id": "000000003160",
@@ -1955,9 +1955,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:27.332Z",
+      "checked_at": "2026-12-14T10:22:34.159Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:27.332Z"
+      "source_checked_at": "2026-12-14T10:22:34.159Z"
     },
     "surfsnow_000000003161": {
       "product_id": "000000003161",
@@ -1970,9 +1970,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:28.655Z",
+      "checked_at": "2026-12-14T10:22:35.205Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:28.655Z"
+      "source_checked_at": "2026-12-14T10:22:35.205Z"
     },
     "surfsnow_000000003162": {
       "product_id": "000000003162",
@@ -1985,9 +1985,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:52:29.968Z",
+      "checked_at": "2026-12-14T10:22:36.283Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:29.968Z"
+      "source_checked_at": "2026-12-14T10:22:36.283Z"
     },
     "surfsnow_000000003175": {
       "product_id": "000000003175",
@@ -2000,9 +2000,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:31.005Z",
+      "checked_at": "2026-12-14T10:22:37.350Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:31.005Z"
+      "source_checked_at": "2026-12-14T10:22:37.350Z"
     },
     "surfsnow_000000003176": {
       "product_id": "000000003176",
@@ -2015,9 +2015,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:32.054Z",
+      "checked_at": "2026-12-14T10:22:38.406Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:32.054Z"
+      "source_checked_at": "2026-12-14T10:22:38.406Z"
     },
     "surfsnow_000000003177": {
       "product_id": "000000003177",
@@ -2030,9 +2030,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:33.179Z",
+      "checked_at": "2026-12-14T10:22:39.472Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:33.179Z"
+      "source_checked_at": "2026-12-14T10:22:39.472Z"
     },
     "surfsnow_000000003178": {
       "product_id": "000000003178",
@@ -2045,9 +2045,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-09-14",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:34.583Z",
+      "checked_at": "2026-12-14T10:22:40.539Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:34.583Z"
+      "source_checked_at": "2026-12-14T10:22:40.539Z"
     },
     "surfsnow_000000003179": {
       "product_id": "000000003179",
@@ -2060,9 +2060,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:52:35.987Z",
+      "checked_at": "2026-12-14T10:22:41.757Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:35.987Z"
+      "source_checked_at": "2026-12-14T10:22:41.757Z"
     },
     "surfsnow_000000003191": {
       "product_id": "000000003191",
@@ -2075,9 +2075,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:52:37.534Z",
+      "checked_at": "2026-12-14T10:22:42.768Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:37.534Z"
+      "source_checked_at": "2026-12-14T10:22:42.768Z"
     },
     "surfsnow_000000003192": {
       "product_id": "000000003192",
@@ -2090,9 +2090,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:52:38.932Z",
+      "checked_at": "2026-12-14T10:22:44.061Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:38.932Z"
+      "source_checked_at": "2026-12-14T10:22:44.061Z"
     },
     "surfsnow_000000003193": {
       "product_id": "000000003193",
@@ -2105,9 +2105,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:52:40.355Z",
+      "checked_at": "2026-12-14T10:22:45.197Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:40.355Z"
+      "source_checked_at": "2026-12-14T10:22:45.197Z"
     },
     "surfsnow_000000003194": {
       "product_id": "000000003194",
@@ -2120,9 +2120,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:52:41.388Z",
+      "checked_at": "2026-12-14T10:22:46.447Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:41.388Z"
+      "source_checked_at": "2026-12-14T10:22:46.447Z"
     },
     "surfsnow_000000003195": {
       "product_id": "000000003195",
@@ -2135,9 +2135,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-11",
-      "checked_at": "2026-12-13T09:52:42.410Z",
+      "checked_at": "2026-12-14T10:22:47.425Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:42.410Z"
+      "source_checked_at": "2026-12-14T10:22:47.425Z"
     },
     "surfsnow_000000003196": {
       "product_id": "000000003196",
@@ -2150,9 +2150,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:43.725Z",
+      "checked_at": "2026-12-14T10:22:48.503Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:43.725Z"
+      "source_checked_at": "2026-12-14T10:22:48.503Z"
     },
     "surfsnow_000000003197": {
       "product_id": "000000003197",
@@ -2165,9 +2165,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-27",
-      "checked_at": "2026-12-13T09:52:45.151Z",
+      "checked_at": "2026-12-14T10:22:49.777Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:45.151Z"
+      "source_checked_at": "2026-12-14T10:22:49.777Z"
     },
     "surfsnow_000000003198": {
       "product_id": "000000003198",
@@ -2180,9 +2180,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-27",
-      "checked_at": "2026-12-13T09:52:46.256Z",
+      "checked_at": "2026-12-14T10:22:50.984Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:46.256Z"
+      "source_checked_at": "2026-12-14T10:22:50.984Z"
     },
     "surfsnow_000000003199": {
       "product_id": "000000003199",
@@ -2196,9 +2196,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:47.652Z",
+      "checked_at": "2026-12-14T10:22:52.259Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:47.652Z"
+      "source_checked_at": "2026-12-14T10:22:52.259Z"
     },
     "surfsnow_000000003200": {
       "product_id": "000000003200",
@@ -2212,9 +2212,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:48.761Z",
+      "checked_at": "2026-12-14T10:22:53.252Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:48.761Z"
+      "source_checked_at": "2026-12-14T10:22:53.252Z"
     },
     "surfsnow_000000003201": {
       "product_id": "000000003201",
@@ -2228,9 +2228,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:50.173Z",
+      "checked_at": "2026-12-14T10:22:54.525Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:50.173Z"
+      "source_checked_at": "2026-12-14T10:22:54.525Z"
     },
     "surfsnow_000000003202": {
       "product_id": "000000003202",
@@ -2244,9 +2244,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:51.291Z",
+      "checked_at": "2026-12-14T10:22:55.528Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:51.291Z"
+      "source_checked_at": "2026-12-14T10:22:55.528Z"
     },
     "surfsnow_000000003203": {
       "product_id": "000000003203",
@@ -2260,9 +2260,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:52.652Z",
+      "checked_at": "2026-12-14T10:22:56.809Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:52.652Z"
+      "source_checked_at": "2026-12-14T10:22:56.809Z"
     },
     "surfsnow_000000003204": {
       "product_id": "000000003204",
@@ -2276,9 +2276,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:52:53.978Z",
+      "checked_at": "2026-12-14T10:22:57.909Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:53.978Z"
+      "source_checked_at": "2026-12-14T10:22:57.909Z"
     },
     "surfsnow_000000003205": {
       "product_id": "000000003205",
@@ -2291,9 +2291,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:55.005Z",
+      "checked_at": "2026-12-14T10:22:59.127Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:55.005Z"
+      "source_checked_at": "2026-12-14T10:22:59.127Z"
     },
     "surfsnow_000000003206": {
       "product_id": "000000003206",
@@ -2306,9 +2306,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:52:56.441Z",
+      "checked_at": "2026-12-14T10:23:00.404Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:56.441Z"
+      "source_checked_at": "2026-12-14T10:23:00.404Z"
     },
     "surfsnow_000000003211": {
       "product_id": "000000003211",
@@ -2321,9 +2321,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-27",
-      "checked_at": "2026-12-13T09:52:57.780Z",
+      "checked_at": "2026-12-14T10:23:01.498Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:57.780Z"
+      "source_checked_at": "2026-12-14T10:23:01.498Z"
     },
     "surfsnow_000000003212": {
       "product_id": "000000003212",
@@ -2336,9 +2336,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:52:58.833Z",
+      "checked_at": "2026-12-14T10:23:02.628Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:58.833Z"
+      "source_checked_at": "2026-12-14T10:23:02.628Z"
     },
     "surfsnow_000000003213": {
       "product_id": "000000003213",
@@ -2351,9 +2351,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:52:59.952Z",
+      "checked_at": "2026-12-14T10:23:03.644Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:52:59.952Z"
+      "source_checked_at": "2026-12-14T10:23:03.644Z"
     },
     "surfsnow_000000003215": {
       "product_id": "000000003215",
@@ -2363,12 +2363,12 @@
       "resort_ids": [
         "winghills-shirotori"
       ],
-      "status": "販售期間內（未驗證庫存）",
+      "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-13",
-      "checked_at": "2026-12-13T09:53:01.026Z",
+      "checked_at": "2026-12-14T10:23:04.706Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:01.026Z"
+      "source_checked_at": "2026-12-14T10:23:04.706Z"
     },
     "surfsnow_000000003216": {
       "product_id": "000000003216",
@@ -2378,12 +2378,12 @@
       "resort_ids": [
         "winghills-shirotori"
       ],
-      "status": "販售期間內（未驗證庫存）",
+      "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-13",
-      "checked_at": "2026-12-13T09:53:02.205Z",
+      "checked_at": "2026-12-14T10:23:05.959Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:02.205Z"
+      "source_checked_at": "2026-12-14T10:23:05.959Z"
     },
     "surfsnow_000000003217": {
       "product_id": "000000003217",
@@ -2396,9 +2396,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2027-03-07",
-      "checked_at": "2026-12-13T09:53:03.357Z",
+      "checked_at": "2026-12-14T10:23:06.946Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:03.357Z"
+      "source_checked_at": "2026-12-14T10:23:06.946Z"
     },
     "surfsnow_000000003218": {
       "product_id": "000000003218",
@@ -2411,9 +2411,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2027-03-07",
-      "checked_at": "2026-12-13T09:53:04.510Z",
+      "checked_at": "2026-12-14T10:23:07.930Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:04.510Z"
+      "source_checked_at": "2026-12-14T10:23:07.930Z"
     },
     "surfsnow_000000003219": {
       "product_id": "000000003219",
@@ -2426,9 +2426,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:05.855Z",
+      "checked_at": "2026-12-14T10:23:08.930Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:05.855Z"
+      "source_checked_at": "2026-12-14T10:23:08.930Z"
     },
     "surfsnow_000000003220": {
       "product_id": "000000003220",
@@ -2441,9 +2441,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:06.978Z",
+      "checked_at": "2026-12-14T10:23:10.227Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:06.978Z"
+      "source_checked_at": "2026-12-14T10:23:10.227Z"
     },
     "surfsnow_000000003238": {
       "product_id": "000000003238",
@@ -2456,9 +2456,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:53:08.004Z",
+      "checked_at": "2026-12-14T10:23:11.237Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:08.004Z"
+      "source_checked_at": "2026-12-14T10:23:11.237Z"
     },
     "surfsnow_000000003239": {
       "product_id": "000000003239",
@@ -2471,9 +2471,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:53:09.140Z",
+      "checked_at": "2026-12-14T10:23:12.323Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:09.140Z"
+      "source_checked_at": "2026-12-14T10:23:12.323Z"
     },
     "surfsnow_000000003240": {
       "product_id": "000000003240",
@@ -2486,9 +2486,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:53:10.171Z",
+      "checked_at": "2026-12-14T10:23:13.527Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:10.171Z"
+      "source_checked_at": "2026-12-14T10:23:13.527Z"
     },
     "surfsnow_000000003241": {
       "product_id": "000000003241",
@@ -2501,9 +2501,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-04",
-      "checked_at": "2026-12-13T09:53:11.209Z",
+      "checked_at": "2026-12-14T10:23:14.842Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:11.209Z"
+      "source_checked_at": "2026-12-14T10:23:14.842Z"
     },
     "surfsnow_000000003242": {
       "product_id": "000000003242",
@@ -2516,9 +2516,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-11",
-      "checked_at": "2026-12-13T09:53:12.639Z",
+      "checked_at": "2026-12-14T10:23:15.913Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:12.639Z"
+      "source_checked_at": "2026-12-14T10:23:15.913Z"
     },
     "surfsnow_000000003243": {
       "product_id": "000000003243",
@@ -2531,9 +2531,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:53:13.961Z",
+      "checked_at": "2026-12-14T10:23:16.985Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:13.961Z"
+      "source_checked_at": "2026-12-14T10:23:16.985Z"
     },
     "surfsnow_000000003244": {
       "product_id": "000000003244",
@@ -2546,9 +2546,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-27",
-      "checked_at": "2026-12-13T09:53:15.459Z",
+      "checked_at": "2026-12-14T10:23:18.219Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:15.459Z"
+      "source_checked_at": "2026-12-14T10:23:18.219Z"
     },
     "surfsnow_000000003245": {
       "product_id": "000000003245",
@@ -2561,9 +2561,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-27",
-      "checked_at": "2026-12-13T09:53:16.791Z",
+      "checked_at": "2026-12-14T10:23:19.285Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:16.791Z"
+      "source_checked_at": "2026-12-14T10:23:19.285Z"
     },
     "surfsnow_000000003246": {
       "product_id": "000000003246",
@@ -2577,9 +2577,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:17.859Z",
+      "checked_at": "2026-12-14T10:23:20.367Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:17.859Z"
+      "source_checked_at": "2026-12-14T10:23:20.367Z"
     },
     "surfsnow_000000003247": {
       "product_id": "000000003247",
@@ -2593,9 +2593,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:19.261Z",
+      "checked_at": "2026-12-14T10:23:21.680Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:19.261Z"
+      "source_checked_at": "2026-12-14T10:23:21.680Z"
     },
     "surfsnow_000000003248": {
       "product_id": "000000003248",
@@ -2609,9 +2609,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:20.678Z",
+      "checked_at": "2026-12-14T10:23:22.760Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:20.678Z"
+      "source_checked_at": "2026-12-14T10:23:22.760Z"
     },
     "surfsnow_000000003249": {
       "product_id": "000000003249",
@@ -2625,9 +2625,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:21.712Z",
+      "checked_at": "2026-12-14T10:23:23.819Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:21.712Z"
+      "source_checked_at": "2026-12-14T10:23:23.819Z"
     },
     "surfsnow_000000003250": {
       "product_id": "000000003250",
@@ -2641,9 +2641,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:23.118Z",
+      "checked_at": "2026-12-14T10:23:24.800Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:23.118Z"
+      "source_checked_at": "2026-12-14T10:23:24.800Z"
     },
     "surfsnow_000000003251": {
       "product_id": "000000003251",
@@ -2657,9 +2657,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:24.766Z",
+      "checked_at": "2026-12-14T10:23:26.034Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:24.766Z"
+      "source_checked_at": "2026-12-14T10:23:26.034Z"
     },
     "surfsnow_000000003276": {
       "product_id": "000000003276",
@@ -2672,9 +2672,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:53:25.875Z",
+      "checked_at": "2026-12-14T10:23:27.231Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:25.875Z"
+      "source_checked_at": "2026-12-14T10:23:27.231Z"
     },
     "surfsnow_000000003277": {
       "product_id": "000000003277",
@@ -2687,9 +2687,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:53:27.280Z",
+      "checked_at": "2026-12-14T10:23:28.296Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:27.280Z"
+      "source_checked_at": "2026-12-14T10:23:28.296Z"
     },
     "surfsnow_000000003278": {
       "product_id": "000000003278",
@@ -2702,9 +2702,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:53:28.377Z",
+      "checked_at": "2026-12-14T10:23:29.383Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:28.377Z"
+      "source_checked_at": "2026-12-14T10:23:29.383Z"
     },
     "surfsnow_000000003279": {
       "product_id": "000000003279",
@@ -2717,9 +2717,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:53:29.493Z",
+      "checked_at": "2026-12-14T10:23:30.605Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:29.493Z"
+      "source_checked_at": "2026-12-14T10:23:30.605Z"
     },
     "surfsnow_000000003288": {
       "product_id": "000000003288",
@@ -2732,9 +2732,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-10-31",
-      "checked_at": "2026-12-13T09:53:30.600Z",
+      "checked_at": "2026-12-14T10:23:31.893Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:30.600Z"
+      "source_checked_at": "2026-12-14T10:23:31.893Z"
     },
     "surfsnow_000000003292": {
       "product_id": "000000003292",
@@ -2747,9 +2747,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-27",
-      "checked_at": "2026-12-13T09:53:32.171Z",
+      "checked_at": "2026-12-14T10:23:33.098Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:32.171Z"
+      "source_checked_at": "2026-12-14T10:23:33.098Z"
     },
     "surfsnow_000000003299": {
       "product_id": "000000003299",
@@ -2759,12 +2759,12 @@
       "resort_ids": [
         "winghills-shirotori"
       ],
-      "status": "販售期間內（未驗證庫存）",
+      "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-13",
-      "checked_at": "2026-12-13T09:53:33.577Z",
+      "checked_at": "2026-12-14T10:23:34.327Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:33.577Z"
+      "source_checked_at": "2026-12-14T10:23:34.327Z"
     },
     "surfsnow_000000003300": {
       "product_id": "000000003300",
@@ -2774,12 +2774,12 @@
       "resort_ids": [
         "winghills-shirotori"
       ],
-      "status": "販售期間內（未驗證庫存）",
+      "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-13",
-      "checked_at": "2026-12-13T09:53:34.601Z",
+      "checked_at": "2026-12-14T10:23:35.630Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:34.601Z"
+      "source_checked_at": "2026-12-14T10:23:35.630Z"
     },
     "surfsnow_000000003301": {
       "product_id": "000000003301",
@@ -2792,9 +2792,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2027-03-07",
-      "checked_at": "2026-12-13T09:53:35.632Z",
+      "checked_at": "2026-12-14T10:23:36.684Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:35.632Z"
+      "source_checked_at": "2026-12-14T10:23:36.684Z"
     },
     "surfsnow_000000003302": {
       "product_id": "000000003302",
@@ -2807,9 +2807,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2027-03-07",
-      "checked_at": "2026-12-13T09:53:36.658Z",
+      "checked_at": "2026-12-14T10:23:37.751Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:36.658Z"
+      "source_checked_at": "2026-12-14T10:23:37.751Z"
     },
     "surfsnow_000000003305": {
       "product_id": "000000003305",
@@ -2822,9 +2822,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:38.009Z",
+      "checked_at": "2026-12-14T10:23:38.821Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:38.009Z"
+      "source_checked_at": "2026-12-14T10:23:38.821Z"
     },
     "surfsnow_000000003306": {
       "product_id": "000000003306",
@@ -2837,9 +2837,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-18",
-      "checked_at": "2026-12-13T09:53:39.332Z",
+      "checked_at": "2026-12-14T10:23:39.947Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:39.332Z"
+      "source_checked_at": "2026-12-14T10:23:39.947Z"
     },
     "surfsnow_000000003322": {
       "product_id": "000000003322",
@@ -2853,9 +2853,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:53:40.790Z",
+      "checked_at": "2026-12-14T10:23:41.013Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:40.790Z"
+      "source_checked_at": "2026-12-14T10:23:41.013Z"
     },
     "surfsnow_000000003323": {
       "product_id": "000000003323",
@@ -2869,9 +2869,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:53:41.899Z",
+      "checked_at": "2026-12-14T10:23:42.307Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:41.899Z"
+      "source_checked_at": "2026-12-14T10:23:42.307Z"
     },
     "surfsnow_000000003325": {
       "product_id": "000000003325",
@@ -2881,12 +2881,12 @@
       "resort_ids": [
         "hakuba-iwatake-snow-field"
       ],
-      "status": "販售期間內（未驗證庫存）",
+      "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-13",
-      "checked_at": "2026-12-13T09:53:43.285Z",
+      "checked_at": "2026-12-14T10:23:43.625Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:43.285Z"
+      "source_checked_at": "2026-12-14T10:23:43.625Z"
     },
     "surfsnow_000000003326": {
       "product_id": "000000003326",
@@ -2896,12 +2896,12 @@
       "resort_ids": [
         "hakuba-iwatake-snow-field"
       ],
-      "status": "販售期間內（未驗證庫存）",
+      "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-13",
-      "checked_at": "2026-12-13T09:53:44.690Z",
+      "checked_at": "2026-12-14T10:23:44.636Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:44.690Z"
+      "source_checked_at": "2026-12-14T10:23:44.636Z"
     },
     "surfsnow_000000003327": {
       "product_id": "000000003327",
@@ -2914,9 +2914,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-10",
-      "checked_at": "2026-12-13T09:53:46.049Z",
+      "checked_at": "2026-12-14T10:23:45.761Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:46.049Z"
+      "source_checked_at": "2026-12-14T10:23:45.761Z"
     },
     "surfsnow_000000003330": {
       "product_id": "000000003330",
@@ -2930,9 +2930,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-15",
-      "checked_at": "2026-12-13T09:53:47.459Z",
+      "checked_at": "2026-12-14T10:23:46.762Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:47.459Z"
+      "source_checked_at": "2026-12-14T10:23:46.762Z"
     },
     "surfsnow_000000003333": {
       "product_id": "000000003333",
@@ -2946,9 +2946,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-31",
-      "checked_at": "2026-12-13T09:53:48.808Z",
+      "checked_at": "2026-12-14T10:23:47.757Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:48.808Z"
+      "source_checked_at": "2026-12-14T10:23:47.757Z"
     },
     "surfsnow_000000003337": {
       "product_id": "000000003337",
@@ -2962,9 +2962,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:53:49.911Z",
+      "checked_at": "2026-12-14T10:23:48.849Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:49.911Z"
+      "source_checked_at": "2026-12-14T10:23:48.849Z"
     },
     "surfsnow_000000003338": {
       "product_id": "000000003338",
@@ -2978,9 +2978,9 @@
       "status": "販售期間內（未驗證庫存）",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-15",
-      "checked_at": "2026-12-13T09:53:51.218Z",
+      "checked_at": "2026-12-14T10:23:49.918Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:51.218Z"
+      "source_checked_at": "2026-12-14T10:23:49.918Z"
     },
     "surfsnow_000000003343": {
       "product_id": "000000003343",
@@ -2994,9 +2994,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-11-15",
-      "checked_at": "2026-12-13T09:53:52.317Z",
+      "checked_at": "2026-12-14T10:23:50.916Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:52.317Z"
+      "source_checked_at": "2026-12-14T10:23:50.916Z"
     },
     "surfsnow_000000003416": {
       "product_id": "000000003416",
@@ -3009,9 +3009,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-01",
       "sale_end": "2026-12-10",
-      "checked_at": "2026-12-13T09:53:53.420Z",
+      "checked_at": "2026-12-14T10:23:51.923Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:53.420Z"
+      "source_checked_at": "2026-12-14T10:23:51.923Z"
     },
     "surfsnow_000000003446": {
       "product_id": "000000003446",
@@ -3024,9 +3024,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-13",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:53:54.432Z",
+      "checked_at": "2026-12-14T10:23:52.908Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:54.432Z"
+      "source_checked_at": "2026-12-14T10:23:52.908Z"
     },
     "surfsnow_000000003450": {
       "product_id": "000000003450",
@@ -3039,9 +3039,9 @@
       "status": "販售期限已過",
       "sale_start": "2026-10-13",
       "sale_end": "2026-11-30",
-      "checked_at": "2026-12-13T09:53:55.734Z",
+      "checked_at": "2026-12-14T10:23:53.973Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-13T09:53:55.734Z"
+      "source_checked_at": "2026-12-14T10:23:53.973Z"
     }
   },
   "scout_news": {
